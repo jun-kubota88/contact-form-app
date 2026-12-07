@@ -17,3 +17,4 @@ Route::middleware('auth')->group(function () {
     Route::get('/admin', [AdminController::class, 'index']);
     Route::get('/admin/contacts/{id}', [AdminController::class, 'show']);
 });
+Route::delete('/admin/contacts/{id}', [AdminController::class, 'destroy']);
