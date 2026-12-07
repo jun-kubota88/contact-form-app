@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdminController;
 use App\Http\Controllers\ContactController;
 use Illuminate\Support\Facades\Route;
 
@@ -8,4 +9,7 @@ Route::post('/contacts/confirm', [ContactController::class, 'confirm']);
 Route::post('/contacts', [ContactController::class, 'store']);
 Route::get('/thanks', function () {
     return view('contact.thanks');
+});
+Route::middleware('auth')->group(function () {
+    Route::get('/admin', [AdminController::class, 'index']);
 });
