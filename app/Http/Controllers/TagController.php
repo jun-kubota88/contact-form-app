@@ -15,4 +15,9 @@ class TagController extends Controller
 
         return redirect('/admin');
     }
+
+    public function edit(Tag $tag)
+    {
+        return view('admin.tags.edit', compact('tag'));
+    }
 }
