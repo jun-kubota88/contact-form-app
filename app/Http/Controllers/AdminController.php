@@ -39,4 +39,12 @@ class AdminController extends Controller
             'tags'
         ));
     }
+
+    public function show($id)
+    {
+        $contact = Contact::with(['category', 'tags'])
+            ->findOrFail($id);
+
+        return view('admin.show', compact('contact'));
+    }
 }
