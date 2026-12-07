@@ -20,4 +20,5 @@ Route::middleware('auth')->group(function () {
     Route::delete('/admin/contacts/{id}', [AdminController::class, 'destroy']);
     Route::post('/admin/tags', [TagController::class, 'store']);
     Route::get('/admin/tags/{tag}/edit', [TagController::class, 'edit']);
+    Route::put('/admin/tags/{tag}', [TagController::class, 'update']);
 });
