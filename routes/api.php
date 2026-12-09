@@ -8,3 +8,4 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 Route::get('/v1/contacts', [ContactController::class, 'index']);
+Route::get('/v1/contacts/{contact}', [ContactController::class, 'show']);
