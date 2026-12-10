@@ -25,7 +25,6 @@
 - Fortify（会員登録・ログイン）の日本語バリデーション対応
 
 ## ER図
-- ER図
 ![ER図](images/ER_Diagram.png)
 
 ## 使用技術
@@ -53,7 +52,7 @@ PHPUnit
 
 ## 環境構築
 - リポジトリの取得
-git clone <リポジトリURL>
+git clone git@github.com:jun-kubota88/contact-form-app.git
 cd contact-form-app
 
 - Dockerコンテナの起動
