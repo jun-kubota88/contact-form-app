@@ -51,21 +51,21 @@ PHPUnit
 - Laravel Pint
 
 ## 環境構築
-- リポジトリの取得
-git clone git@github.com:jun-kubota88/contact-form-app.git
-cd contact-form-app
+リポジトリの取得
+- git clone git@github.com:jun-kubota88/contact-form-app.git
+- cd contact-form-app
 
-- Dockerコンテナの起動
-docker compose up -d --build
+Dockerコンテナの起動
+- docker compose up -d --build
 
-- .envファイル作成
-cp .env.example .env
+.envファイル作成
+- cp .env.example .env
 
-- アプリケーションキー生成
-docker compose exec laravel.test php artisan key:generate
+アプリケーションキー生成
+- docker compose exec laravel.test php artisan key:generate
  
-- マイグレーション・シーディング
-docker compose exec laravel.test php artisan migrate --seed
+マイグレーション・シーディング
+- docker compose exec laravel.test php artisan migrate --seed
 
 ## APIエンドポイント一覧
 - Method	Endpoint	            内容
