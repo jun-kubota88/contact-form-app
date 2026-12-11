@@ -118,7 +118,7 @@ docker compose exec laravel.test php artisan test
 docker compose exec laravel.test php artisan test --coverage
 ```
 
-Code Coverage: 75.8%
+**Code Coverage: 75.8%**
 
 ## PHPUnit設定
 <env name="DB_CONNECTION" value="sqlite"/>
