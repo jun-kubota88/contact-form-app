@@ -150,8 +150,12 @@ docker compose exec laravel.test php artisan test --coverage
 **Code Coverage: 75.8%**
 
 ## テスト結果
-29 Passed
-320 Assertions
+
+| 項目 | 結果 |
+|------|------|
+| Tests | 35 Passed |
+| Assertions | 327 |
+| Coverage | 75.8% |
 
 ## シーディングデータ
 ログイン用ユーザー
