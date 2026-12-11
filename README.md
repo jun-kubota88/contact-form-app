@@ -60,6 +60,10 @@ PHPUnit
 2. .envファイル作成
 - cp .env.example .env
 
+以下を追加
+- WWWUSER=1000
+- WWWGROUP=1000
+
 ※ .envを以下のように修正してください
 - DB_HOST=mysql
 - DB_DATABASE=laravel
