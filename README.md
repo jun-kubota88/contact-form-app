@@ -51,28 +51,30 @@ PHPUnit
 - Laravel Pint
 
 ## 環境構築
-1. リポジトリ取得
+
+1. リポジトリの取得
 git clone git@github.com:jun-kubota88/contact-form-app.git
+
 cd contact-form-app
-2. 環境変数ファイル作成
+
+2. .envファイル作成
 cp .env.example .env
-3. PHP依存パッケージのインストール
+
+3. Composerパッケージのインストール
 docker run --rm \
--u "$(id -u):$(id -g)" \
 -v $(pwd):/var/www/html \
 -w /var/www/html \
 laravelsail/php82-composer:latest \
 composer install
-4. Dockerコンテナ起動
+
+4. Dockerコンテナの起動
 docker compose up -d --build
+
 5. アプリケーションキー生成
 docker compose exec laravel.test php artisan key:generate
+
 6. マイグレーション・シーディング
 docker compose exec laravel.test php artisan migrate --seed
-7. フロントエンド依存関係インストール
-docker compose exec laravel.test npm install
-8. Vite起動
-docker compose exec laravel.test npm run dev
 
 ## APIエンドポイント一覧
 - Method	Endpoint	            内容
