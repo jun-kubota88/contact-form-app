@@ -90,7 +90,7 @@ composer install
 - sail npm install
 
 8. Vite起動
-- sail npm run de
+- sail npm run dev
 
 ## APIエンドポイント一覧
 - Method	Endpoint	            内容
