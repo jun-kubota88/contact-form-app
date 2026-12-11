@@ -105,8 +105,20 @@ composer install
 | DELETE | /api/v1/contacts/{id} | お問い合わせ削除 |
 
 ## テスト
-- テスト実行
+
+### テスト実行
+
+```bash
 docker compose exec laravel.test php artisan test
+```
+
+### カバレッジ確認
+
+```bash
+docker compose exec laravel.test php artisan test --coverage
+```
+
+Code Coverage: 75.8%
 
 ## PHPUnit設定
 <env name="DB_CONNECTION" value="sqlite"/>
