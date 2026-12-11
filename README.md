@@ -86,6 +86,12 @@ composer install
 6. マイグレーション・シーディング
 - docker compose exec laravel.test php artisan migrate --seed
 
+7. フロントエンド依存関係インストール
+- sail npm install
+
+8. Vite起動
+- sail npm run de
+
 ## APIエンドポイント一覧
 - Method	Endpoint	            内容
 - GET	    /api/v1/contacts	    お問い合わせ一覧取得
