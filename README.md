@@ -121,15 +121,12 @@ docker compose exec laravel.test php artisan test --coverage
 **Code Coverage: 75.8%**
 
 ## PHPUnit設定
-<env name="DB_CONNECTION" value="sqlite"/>
-<env name="DB_DATABASE" value=":memory:"/>
+- <env name="DB_CONNECTION" value="sqlite"/>
+- <env name="DB_DATABASE" value=":memory:"/>
 
 ## テスト結果
 29 Passed
 320 Assertions
-
-## Code Coverage
-75.8%
 
 ## シーディングデータ
 ログイン用ユーザー
