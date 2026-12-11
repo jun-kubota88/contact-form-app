@@ -53,12 +53,12 @@ PHPUnit
 ## 環境構築
 
 1. リポジトリの取得
-git clone git@github.com:jun-kubota88/contact-form-app.git
+- git clone git@github.com:jun-kubota88/contact-form-app.git
 
-cd contact-form-app
+- cd contact-form-app
 
 2. .envファイル作成
-cp .env.example .env
+- cp .env.example .env
 
 3. Composerパッケージのインストール
 docker run --rm \
@@ -68,13 +68,13 @@ laravelsail/php82-composer:latest \
 composer install
 
 4. Dockerコンテナの起動
-docker compose up -d --build
+- docker compose up -d --build
 
 5. アプリケーションキー生成
-docker compose exec laravel.test php artisan key:generate
+- docker compose exec laravel.test php artisan key:generate
 
 6. マイグレーション・シーディング
-docker compose exec laravel.test php artisan migrate --seed
+- docker compose exec laravel.test php artisan migrate --seed
 
 ## APIエンドポイント一覧
 - Method	Endpoint	            内容
