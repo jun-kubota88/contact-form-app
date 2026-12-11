@@ -1,4 +1,4 @@
-# お問い合わせフォーム
+# COACHTECH お問い合わせフォーム
 
 ## 概要
 お問い合わせフォーム・管理機能を備えた Laravel アプリケーションです。
@@ -25,7 +25,6 @@
 - Fortify（会員登録・ログイン）の日本語バリデーション対応
 
 ## ER図
-- ER図
 ![ER図](images/ER_Diagram.png)
 
 ## 使用技術
@@ -52,29 +51,54 @@ PHPUnit
 - Laravel Pint
 
 ## 環境構築
-- リポジトリの取得
-git clone <リポジトリURL>
-cd contact-form-app
 
-- Dockerコンテナの起動
-docker compose up -d --build
+1. リポジトリの取得
+- git clone git@github.com:jun-kubota88/contact-form-app.git
 
-- .envファイル作成
-cp .env.example .env
+- cd contact-form-app
 
-- アプリケーションキー生成
-docker compose exec laravel.test php artisan key:generate
- 
-- マイグレーション・シーディング
-docker compose exec laravel.test php artisan migrate --seed
+2. .envファイル作成
+- cp .env.example .env
+
+以下を追加
+- WWWUSER=1000
+- WWWGROUP=1000
+
+※ .envを以下のように修正してください
+- DB_HOST=mysql
+- DB_DATABASE=laravel
+- DB_USERNAME=sail
+- DB_PASSWORD=password
+
+3. Composerパッケージのインストール
+- docker run --rm \
+-v $(pwd):/var/www/html \
+-w /var/www/html \
+laravelsail/php82-composer:latest \
+composer install
+
+4. Dockerコンテナの起動
+- docker compose up -d --build
+
+5. アプリケーションキー生成
+- docker compose exec laravel.test php artisan key:generate
+
+6. マイグレーション・シーディング
+- docker compose exec laravel.test php artisan migrate --seed
+
+7. フロントエンド依存関係インストール
+- sail npm install
+
+8. Vite起動
+- sail npm run dev
 
 ## APIエンドポイント一覧
-Method	Endpoint	            内容
-GET	    /api/v1/contacts	    お問い合わせ一覧取得
-GET	    /api/v1/contacts/{id}	お問い合わせ詳細取得
-POST	/api/v1/contacts	    お問い合わせ作成
-PUT	    /api/v1/contacts/{id}	お問い合わせ更新
-DELETE	/api/v1/contacts/{id}	お問い合わせ削除
+- Method	Endpoint	            内容
+- GET	    /api/v1/contacts	    お問い合わせ一覧取得
+- GET	    /api/v1/contacts/{id}	お問い合わせ詳細取得
+- POST	    /api/v1/contacts	    お問い合わせ作成
+- PUT	    /api/v1/contacts/{id}	お問い合わせ更新
+- DELETE	/api/v1/contacts/{id}	お問い合わせ削除
 
 ## テスト
 - テスト実行
@@ -89,7 +113,7 @@ docker compose exec laravel.test php artisan test
 320 Assertions
 
 ## Code Coverage
-71.4%
+75.8%
 
 ## シーディングデータ
 ログイン用ユーザー
