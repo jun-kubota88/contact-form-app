@@ -210,12 +210,13 @@ AP05 お問い合わせ削除API
 - DELETE /api/v1/contacts/{id}
 - 指定したお問い合わせ情報を削除
 
-## 開発環境URL
-アプリケーション
-- http://localhost
+## 動作確認URL
 
-## phpMyAdmin
-- http://localhost:8080
+- アプリケーション
+  - http://localhost
+
+- phpMyAdmin
+  - http://localhost:8080
 
 ## 確認事項
 
