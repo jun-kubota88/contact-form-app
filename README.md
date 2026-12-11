@@ -58,7 +58,11 @@ PHPUnit
 - cd contact-form-app
 
 2. .envファイル作成
-- cp .env.example .env
+※ .envを以下のように修正してください
+- DB_HOST=mysql
+- DB_DATABASE=laravel
+- DB_USERNAME=sail
+- DB_PASSWORD=password
 
 3. Composerパッケージのインストール
 - docker run --rm \
