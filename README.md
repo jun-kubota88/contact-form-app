@@ -52,47 +52,76 @@
 - Laravel Pint
 - Code Coverage: 75.8%
 
-## 環境構築
+# 環境構築
 
-1. リポジトリの取得
-- git clone git@github.com:jun-kubota88/contact-form-app.git
+## 1. リポジトリの取得
 
-- cd contact-form-app
+```bash
+git clone git@github.com:jun-kubota88/contact-form-app.git
+cd contact-form-app
+```
 
-2. .envファイル作成
-- cp .env.example .env
+## 2. .envファイル作成
 
-以下を追加
-- WWWUSER=1000
-- WWWGROUP=1000
+```bash
+cp .env.example .env
+```
 
-※ .envを以下のように修正してください
-- DB_HOST=mysql
-- DB_DATABASE=laravel
-- DB_USERNAME=sail
-- DB_PASSWORD=password
+.env に以下を追加
 
-3. Composerパッケージのインストール
-- docker run --rm \
+```env
+WWWUSER=1000
+WWWGROUP=1000
+```
+
+また、以下のように修正してください。
+
+```env
+DB_HOST=mysql
+DB_DATABASE=laravel
+DB_USERNAME=sail
+DB_PASSWORD=password
+```
+
+## 3. Composerパッケージのインストール
+
+```bash
+docker run --rm \
 -v $(pwd):/var/www/html \
 -w /var/www/html \
 laravelsail/php82-composer:latest \
 composer install
+```
 
-4. Dockerコンテナの起動
-- docker compose up -d --build
+## 4. Dockerコンテナ起動
 
-5. アプリケーションキー生成
-- docker compose exec laravel.test php artisan key:generate
+```bash
+docker compose up -d --build
+```
 
-6. マイグレーション・シーディング
-- docker compose exec laravel.test php artisan migrate --seed
+## 5. アプリケーションキー生成
 
-7. フロントエンド依存関係インストール
-- sail npm install
+```bash
+docker compose exec laravel.test php artisan key:generate
+```
 
-8. Vite起動
-- sail npm run dev
+## 6. マイグレーション・シーディング
+
+```bash
+docker compose exec laravel.test php artisan migrate --seed
+```
+
+## 7. フロントエンド依存関係インストール
+
+```bash
+sail npm install
+```
+
+## 8. Vite起動
+
+```bash
+sail npm run dev
+```
 
 ## APIエンドポイント一覧
 
