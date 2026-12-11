@@ -47,7 +47,7 @@
 - Vite
 
 ## テスト・品質管理
-PHPUnit
+- PHPUnit
 - Laravel Pint
 
 ## 環境構築
