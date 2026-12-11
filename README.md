@@ -61,7 +61,7 @@ PHPUnit
 - cp .env.example .env
 
 3. Composerパッケージのインストール
-docker run --rm \
+- docker run --rm \
 -v $(pwd):/var/www/html \
 -w /var/www/html \
 laravelsail/php82-composer:latest \
