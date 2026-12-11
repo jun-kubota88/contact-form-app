@@ -187,29 +187,6 @@ password : password
 - 重複チェック
 - 文字数チェック
 
-API
-AP01 お問い合わせ一覧取得API
-- GET /api/v1/contacts
-- お問い合わせ一覧を取得
-- category_id パラメータによるカテゴリ絞り込みに対応
-
-AP02 お問い合わせ詳細取得API
-- GET /api/v1/contacts/{id}
-- 指定したお問い合わせの詳細情報を取得
-
-AP03 お問い合わせ登録API
-- POST /api/v1/contacts
-- お問い合わせ情報を登録
-- バリデーション対応
-
-AP04 お問い合わせ更新API
-- PUT /api/v1/contacts/{id}
-- 指定したお問い合わせ情報を更新
-
-AP05 お問い合わせ削除API
-- DELETE /api/v1/contacts/{id}
-- 指定したお問い合わせ情報を削除
-
 ## 動作確認URL
 
 - アプリケーション
