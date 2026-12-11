@@ -96,7 +96,11 @@ composer install
 - Method	Endpoint	            内容
 - GET	    /api/v1/contacts	    お問い合わせ一覧取得
 - GET	    /api/v1/contacts/{id}	お問い合わせ詳細取得
+<<<<<<< HEAD
+- POST	    /api/v1/contacts	    お問い合わせ作成
+=======
 - POST	/api/v1/contacts	    お問い合わせ作成
+>>>>>>> main
 - PUT	    /api/v1/contacts/{id}	お問い合わせ更新
 - DELETE	/api/v1/contacts/{id}	お問い合わせ削除
 
@@ -113,7 +117,7 @@ docker compose exec laravel.test php artisan test
 320 Assertions
 
 ## Code Coverage
-71.4%
+75.8%
 
 ## シーディングデータ
 ログイン用ユーザー
