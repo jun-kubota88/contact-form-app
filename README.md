@@ -49,6 +49,7 @@
 ## テスト・品質管理
 - PHPUnit
 - Laravel Pint
+- Code Coverage: 75.8%
 
 ## 環境構築
 
