@@ -155,8 +155,11 @@ docker compose exec laravel.test php artisan test --coverage
 
 ## シーディングデータ
 ログイン用ユーザー
-email : test@example.com
+
+```text
+email    : test@example.com
 password : password
+```
 
 ## 動作確認済み機能
 お問い合わせ機能
